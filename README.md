@@ -1,4 +1,4 @@
-# Hi, I'm Arz 👋
+# Hi, I'm Alireza 👋
 
 Python developer focused on **AI engineering** and **marketing websites**. I build APIs, web frontends, bots, and data automation with Python and TypeScript.
 
